@@ -1,0 +1,1223 @@
+[
+  {
+    "joint": "back",
+    "actuator": "p_back",
+    "range": [
+      -1.67551608191,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "head",
+    "actuator": "p_head",
+    "range": [
+      0.0,
+      3.14159265359
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "neckYaw",
+    "actuator": "p_neckYaw",
+    "range": [
+      -1.57079632679,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "nod",
+    "actuator": "p_nod",
+    "range": [
+      -0.418879020479,
+      0.418879020479
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "earR",
+    "actuator": "p_earR",
+    "range": [
+      -0.698131700798,
+      0.698131700798
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "earL",
+    "actuator": "p_earL",
+    "range": [
+      -0.698131700798,
+      0.698131700798
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "doorR",
+    "actuator": "p_doorR",
+    "range": [
+      -1.72787595947,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "mirrorR",
+    "actuator": "p_mirrorR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "doorL",
+    "actuator": "p_doorL",
+    "range": [
+      0.0,
+      1.72787595947
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "mirrorL",
+    "actuator": "p_mirrorL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "rail",
+    "actuator": "p_rail",
+    "range": [
+      0.0,
+      0.013101
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "trunnionY",
+    "actuator": "p_trunnionY",
+    "range": [
+      -0.02365,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "trunnionZ",
+    "actuator": "p_trunnionZ",
+    "range": [
+      0.0,
+      0.030833
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "nose",
+    "actuator": "p_nose",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "hatch",
+    "actuator": "p_hatch",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "bumper",
+    "actuator": "p_bumper",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "catchPin",
+    "actuator": "p_catchPin",
+    "range": [
+      0.0,
+      0.005104
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "pitch",
+    "actuator": "p_pitch",
+    "range": [
+      0.0,
+      1.3962634016
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lowerLink",
+    "actuator": "p_lowerLink",
+    "range": [
+      0.0,
+      0.174532925199
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "dockZ",
+    "actuator": "p_dockZ",
+    "range": [
+      -0.005544,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "dockX",
+    "actuator": "p_dockX",
+    "range": [
+      -0.209439510239,
+      0.0
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "belly",
+    "actuator": "p_belly",
+    "range": [
+      0.0,
+      0.209439510239
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "waist",
+    "actuator": "p_waist",
+    "range": [
+      -3.14159265359,
+      3.14159265359
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "hipR",
+    "actuator": "p_hipR",
+    "range": [
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "splayR",
+    "actuator": "p_splayR",
+    "range": [
+      -0.2617993877991494,
+      0.10471975511965978
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "thighR",
+    "actuator": "p_thighR",
+    "range": [
+      -0.994837673637,
+      0.994837673637
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "kneeR",
+    "actuator": "p_kneeR",
+    "range": [
+      -1.5707963267948966,
+      0.916297857297
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "slideR",
+    "actuator": "p_slideR",
+    "range": [
+      -2.44249065418e-18,
+      0.053812
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "latchR",
+    "actuator": "p_latchR",
+    "range": [
+      0.0,
+      0.002541
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "guideR",
+    "actuator": "p_guideR",
+    "range": [
+      0.0,
+      0.001144
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "ventR",
+    "actuator": "p_ventR",
+    "range": [
+      0.0,
+      4.71238898038
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "tankR",
+    "actuator": "p_tankR",
+    "range": [
+      0.0,
+      0.020482
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "guardR",
+    "actuator": "p_guardR",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "shieldSlideR",
+    "actuator": "p_shieldSlideR",
+    "range": [
+      -0.012672,
+      0.002937
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "rockR",
+    "actuator": "p_rockR",
+    "range": [
+      -0.2617993877991494,
+      0.2617993877991494
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "ankleR",
+    "actuator": "p_ankleR",
+    "range": [
+      -0.427605666739,
+      0.427605666739
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "pinchR",
+    "actuator": "p_pinchR",
+    "range": [
+      0.0,
+      0.001188
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "toeR",
+    "actuator": "p_toeR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "heelR",
+    "actuator": "p_heelR",
+    "range": [
+      -2.75762021815,
+      0.0
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "hipL",
+    "actuator": "p_hipL",
+    "range": [
+      -1.5707963267948966,
+      1.5707963267948966
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "splayL",
+    "actuator": "p_splayL",
+    "range": [
+      -0.10471975511965978,
+      0.2617993877991494
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "thighL",
+    "actuator": "p_thighL",
+    "range": [
+      -0.994837673637,
+      0.994837673637
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "kneeL",
+    "actuator": "p_kneeL",
+    "range": [
+      -1.5707963267948966,
+      0.916297857297
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "slideL",
+    "actuator": "p_slideL",
+    "range": [
+      -2.44249065418e-18,
+      0.053812
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "latchL",
+    "actuator": "p_latchL",
+    "range": [
+      0.0,
+      0.002541
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "guideL",
+    "actuator": "p_guideL",
+    "range": [
+      0.0,
+      0.001144
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "ventL",
+    "actuator": "p_ventL",
+    "range": [
+      -4.71238898038,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "tankL",
+    "actuator": "p_tankL",
+    "range": [
+      0.0,
+      0.020482
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "guardL",
+    "actuator": "p_guardL",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "shieldSlideL",
+    "actuator": "p_shieldSlideL",
+    "range": [
+      -0.002937,
+      0.012672
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "rockL",
+    "actuator": "p_rockL",
+    "range": [
+      -0.2617993877991494,
+      0.2617993877991494
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "ankleL",
+    "actuator": "p_ankleL",
+    "range": [
+      -0.427605666739,
+      0.427605666739
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "pinchL",
+    "actuator": "p_pinchL",
+    "range": [
+      -0.001188,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "toeL",
+    "actuator": "p_toeL",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "heelL",
+    "actuator": "p_heelL",
+    "range": [
+      -2.75762021815,
+      0.0
+    ],
+    "peak": 0.25,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "frontR",
+    "actuator": "p_frontR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "wheelRollR",
+    "actuator": "p_wheelRollR",
+    "range": [
+      -3.14159265359,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "liftR",
+    "actuator": "p_liftR",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lampR",
+    "actuator": "p_lampR",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lampFoldR",
+    "actuator": "p_lampFoldR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "cornerR",
+    "actuator": "p_cornerR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "frontL",
+    "actuator": "p_frontL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "wheelRollL",
+    "actuator": "p_wheelRollL",
+    "range": [
+      -3.14159265359,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "liftL",
+    "actuator": "p_liftL",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lampL",
+    "actuator": "p_lampL",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lampFoldL",
+    "actuator": "p_lampFoldL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "cornerL",
+    "actuator": "p_cornerL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "armR",
+    "actuator": "p_armR",
+    "range": [
+      -0.01606,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "swingR",
+    "actuator": "p_swingR",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "insetR",
+    "actuator": "p_insetR",
+    "range": [
+      -0.011671,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "raiseR",
+    "actuator": "p_raiseR",
+    "range": [
+      -1.91986217719,
+      1.91986217719
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "socketR",
+    "actuator": "p_socketR",
+    "range": [
+      -0.079,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "reachR",
+    "actuator": "p_reachR",
+    "range": [
+      -0.785398163397,
+      0.785398163397
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "stackR",
+    "actuator": "p_stackR",
+    "range": [
+      -0.005489,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "twistR",
+    "actuator": "p_twistR",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "cuffR",
+    "actuator": "p_cuffR",
+    "range": [
+      0.0,
+      0.008019
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "elbowR",
+    "actuator": "p_elbowR",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "coverRailR",
+    "actuator": "p_coverRailR",
+    "range": [
+      0.0,
+      0.001408
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "flapR",
+    "actuator": "p_flapR",
+    "range": [
+      -3.08923277603,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lidR",
+    "actuator": "p_lidR",
+    "range": [
+      0.0,
+      1.83259571459
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "handR",
+    "actuator": "p_handR",
+    "range": [
+      -3.14159265359,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "wristR",
+    "actuator": "p_wristR",
+    "range": [
+      -1.57079632679,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "fingersR",
+    "actuator": "p_fingersR",
+    "range": [
+      -1.1344640138,
+      1.1344640138
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "indexR",
+    "actuator": "p_indexR",
+    "range": [
+      -1.23918376892,
+      1.23918376892
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "tipR",
+    "actuator": "p_tipR",
+    "range": [
+      -1.06465084372,
+      1.06465084372
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "armL",
+    "actuator": "p_armL",
+    "range": [
+      -0.01606,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "swingL",
+    "actuator": "p_swingL",
+    "range": [
+      0.0,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "insetL",
+    "actuator": "p_insetL",
+    "range": [
+      -0.011671,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "raiseL",
+    "actuator": "p_raiseL",
+    "range": [
+      -1.91986217719,
+      1.91986217719
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "socketL",
+    "actuator": "p_socketL",
+    "range": [
+      0.0,
+      0.079
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "reachL",
+    "actuator": "p_reachL",
+    "range": [
+      -0.785398163397,
+      0.785398163397
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "stackL",
+    "actuator": "p_stackL",
+    "range": [
+      -0.005489,
+      0.0
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "twistL",
+    "actuator": "p_twistL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "cuffL",
+    "actuator": "p_cuffL",
+    "range": [
+      0.0,
+      0.008019
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "elbowL",
+    "actuator": "p_elbowL",
+    "range": [
+      -1.57079632679,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "coverRailL",
+    "actuator": "p_coverRailL",
+    "range": [
+      0.0,
+      0.001408
+    ],
+    "peak": 10.0,
+    "no_load": 0.06,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "flapL",
+    "actuator": "p_flapL",
+    "range": [
+      0.0,
+      3.08923277603
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "lidL",
+    "actuator": "p_lidL",
+    "range": [
+      0.0,
+      1.83259571459
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "handL",
+    "actuator": "p_handL",
+    "range": [
+      -3.14159265359,
+      0.0
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "wristL",
+    "actuator": "p_wristL",
+    "range": [
+      -1.57079632679,
+      1.57079632679
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "fingersL",
+    "actuator": "p_fingersL",
+    "range": [
+      -1.1344640138,
+      1.1344640138
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "indexL",
+    "actuator": "p_indexL",
+    "range": [
+      -1.23918376892,
+      1.23918376892
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "tipL",
+    "actuator": "p_tipL",
+    "range": [
+      -1.06465084372,
+      1.06465084372
+    ],
+    "peak": 0.075,
+    "no_load": 8.0,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "axle_rearR0",
+    "actuator": "v_axle_rearR0",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  },
+  {
+    "joint": "axle_rearR1",
+    "actuator": "v_axle_rearR1",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  },
+  {
+    "joint": "axle_rearL0",
+    "actuator": "v_axle_rearL0",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  },
+  {
+    "joint": "axle_rearL1",
+    "actuator": "v_axle_rearL1",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  },
+  {
+    "joint": "steer_frontR",
+    "actuator": "p_steer_frontR",
+    "range": [
+      -0.436332312999,
+      0.436332312999
+    ],
+    "peak": 0.075,
+    "no_load": null,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "axle_frontR",
+    "actuator": "v_axle_frontR",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  },
+  {
+    "joint": "steer_frontL",
+    "actuator": "p_steer_frontL",
+    "range": [
+      -0.436332312999,
+      0.436332312999
+    ],
+    "peak": 0.075,
+    "no_load": null,
+    "passive_damping": 0.0
+  },
+  {
+    "joint": "axle_frontL",
+    "actuator": "v_axle_frontL",
+    "range": [
+      -320.0,
+      320.0
+    ],
+    "peak": 0.15,
+    "no_load": null,
+    "passive_damping": 5e-05
+  }
+]

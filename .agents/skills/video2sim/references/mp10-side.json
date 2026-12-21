@@ -1,0 +1,87 @@
+[
+  {
+    "view": "MP-10 side view at 00:39",
+    "anchors": [
+      "front axle",
+      "last axle"
+    ],
+    "reference": {
+      "front axle": [
+        220,
+        274
+      ],
+      "last axle": [
+        507,
+        275
+      ],
+      "middle axle": [
+        425,
+        275
+      ],
+      "stack tip": [
+        312,
+        43
+      ],
+      "rear roof edge": [
+        303,
+        94
+      ],
+      "left end of stripe": [
+        147,
+        201
+      ],
+      "right end of stripe": [
+        306,
+        202
+      ],
+      "tank bottom": [
+        348,
+        301
+      ],
+      "tail lip": [
+        595,
+        201
+      ]
+    },
+    "models": {
+      "R0": {
+        "front axle": [
+          203,
+          526
+        ],
+        "last axle": [
+          751,
+          526
+        ],
+        "middle axle": [
+          600,
+          526
+        ],
+        "stack tip": [
+          443,
+          42
+        ],
+        "rear roof edge": [
+          426,
+          119
+        ],
+        "left end of stripe": [
+          98,
+          329
+        ],
+        "right end of stripe": [
+          411,
+          329
+        ],
+        "tank bottom": [
+          448,
+          583
+        ],
+        "tail lip": [
+          922,
+          399
+        ]
+      }
+    }
+  }
+]

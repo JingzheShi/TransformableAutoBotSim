@@ -1,0 +1,10 @@
+*.ts
+*.so
+*.mjb
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+checkpoints/
+runs/
+MUJOCO_LOG.TXT

@@ -1,0 +1,168 @@
+{
+  "observation_version": "2.3",
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "observation": {
+    "total": 283,
+    "slices": {
+      "linear": [
+        0,
+        3
+      ],
+      "angular": [
+        3,
+        6
+      ],
+      "gravity": [
+        6,
+        9
+      ],
+      "position": [
+        9,
+        80
+      ],
+      "velocity": [
+        80,
+        155
+      ],
+      "last": [
+        155,
+        230
+      ],
+      "feet": [
+        230,
+        232
+      ],
+      "wheels": [
+        232,
+        236
+      ],
+      "mode": [
+        236,
+        240
+      ],
+      "shape": [
+        240,
+        243
+      ],
+      "command": [
+        243,
+        246
+      ],
+      "mask": [
+        246,
+        252
+      ],
+      "route": [
+        252,
+        253
+      ],
+      "terrain": [
+        253,
+        278
+      ],
+      "ramped": [
+        278,
+        281
+      ],
+      "gait": [
+        281,
+        283
+      ]
+    }
+  },
+  "action": {
+    "total": 75,
+    "bounded_joint_position": 71,
+    "wheel_velocity": 4,
+    "wheel_indices": [
+      25,
+      41,
+      51,
+      55
+    ],
+    "steering_indices": [
+      24,
+      40
+    ],
+    "ordering": "actuator_order",
+    "type": "absolute SI targets"
+  },
+  "actuator_order": [
+    "p_waist",
+    "p_nose",
+    "p_crank",
+    "p_hatch",
+    "p_head",
+    "p_bib",
+    "p_nod",
+    "p_neckYaw",
+    "p_visor",
+    "p_helmet",
+    "p_motor",
+    "p_collarR",
+    "p_swingR",
+    "p_armR",
+    "p_socketR",
+    "p_raiseR",
+    "p_reachR",
+    "p_twistR",
+    "p_elbowR",
+    "p_rollR",
+    "p_lidR",
+    "p_handR",
+    "p_wristR",
+    "p_fingersR",
+    "p_steer_frontR",
+    "v_wheel_frontR",
+    "p_fenderR",
+    "p_collarL",
+    "p_swingL",
+    "p_armL",
+    "p_socketL",
+    "p_raiseL",
+    "p_reachL",
+    "p_twistL",
+    "p_elbowL",
+    "p_rollL",
+    "p_lidL",
+    "p_handL",
+    "p_wristL",
+    "p_fingersL",
+    "p_steer_frontL",
+    "v_wheel_frontL",
+    "p_fenderL",
+    "p_roof",
+    "p_deck",
+    "p_wing",
+    "p_lockR",
+    "p_lockL",
+    "p_bogieR",
+    "p_tailR",
+    "p_nozzleR",
+    "v_wheel_rearR",
+    "p_bogieL",
+    "p_tailL",
+    "p_nozzleL",
+    "v_wheel_rearL",
+    "p_belt",
+    "p_hipR",
+    "p_splayR",
+    "p_thighR",
+    "p_kneeR",
+    "p_shinR",
+    "p_ventR",
+    "p_rockR",
+    "p_toeR",
+    "p_heelR",
+    "p_hipL",
+    "p_splayL",
+    "p_thighL",
+    "p_kneeL",
+    "p_shinL",
+    "p_ventL",
+    "p_rockL",
+    "p_toeL",
+    "p_heelL"
+  ]
+}

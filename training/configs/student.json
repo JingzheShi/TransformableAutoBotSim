@@ -1,0 +1,11 @@
+{
+  "task": "student",
+  "arch": "gru",
+  "worlds": 32,
+  "horizon": 48,
+  "batch": 16,
+  "bc": 150,
+  "dagger": 200,
+  "ppo": 300,
+  "ramp": true
+}

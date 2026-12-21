@@ -1,0 +1,1 @@
+For a project tour or a hands-on demo, read [ReadmeAgents.md](docs/ReadmeAgents.md). For toy reconstruction, open [.agents/skills/video2sim/SKILL.md](.agents/skills/video2sim/SKILL.md) directly. For a specific code change, work directly on that request.

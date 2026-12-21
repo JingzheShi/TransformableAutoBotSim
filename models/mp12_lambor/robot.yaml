@@ -1,0 +1,455 @@
+{
+  "name": "mp12",
+  "directory": "mp12_lambor",
+  "assets": {
+    "routes": "routes/hard.json",
+    "detents": "routes/detents.json",
+    "proxy": "mjcf/unified_proxy.xml",
+    "terrain": "mjcf/unified_terrain.xml",
+    "full": "mjcf/unified_full.xml",
+    "full_ramp": "mjcf/unified_full_ramp.xml"
+  },
+  "observation_version": "2.3",
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "observation": {
+    "total": 271,
+    "slices": {
+      "linear": [
+        0,
+        3
+      ],
+      "angular": [
+        3,
+        6
+      ],
+      "gravity": [
+        6,
+        9
+      ],
+      "position": [
+        9,
+        76
+      ],
+      "velocity": [
+        76,
+        147
+      ],
+      "last": [
+        147,
+        218
+      ],
+      "feet": [
+        218,
+        220
+      ],
+      "wheels": [
+        220,
+        224
+      ],
+      "mode": [
+        224,
+        228
+      ],
+      "shape": [
+        228,
+        231
+      ],
+      "command": [
+        231,
+        234
+      ],
+      "mask": [
+        234,
+        240
+      ],
+      "route": [
+        240,
+        241
+      ],
+      "terrain": [
+        241,
+        266
+      ],
+      "ramped": [
+        266,
+        269
+      ],
+      "gait": [
+        269,
+        271
+      ]
+    }
+  },
+  "action": {
+    "total": 71,
+    "bounded_joint_position": 67,
+    "wheel_velocity": 4,
+    "wheel_indices": [
+      6,
+      9,
+      53,
+      68
+    ],
+    "steering_indices": [
+      5,
+      8
+    ],
+    "ordering": "actuator_order",
+    "type": "absolute SI targets"
+  },
+  "actuator_order": [
+    "p_nose",
+    "p_neckYaw",
+    "p_nod",
+    "p_head",
+    "p_bogieL",
+    "p_steer_frontL",
+    "v_frontRollL",
+    "p_bogieR",
+    "p_steer_frontR",
+    "v_frontRollR",
+    "p_roof",
+    "p_glassL",
+    "p_glassR",
+    "p_armL",
+    "p_swingL",
+    "p_reachL",
+    "p_raiseL",
+    "p_extendL",
+    "p_elbowL",
+    "p_twistL",
+    "p_lidL",
+    "p_returnL",
+    "p_handL",
+    "p_wristL",
+    "p_fingersL",
+    "p_armR",
+    "p_swingR",
+    "p_reachR",
+    "p_raiseR",
+    "p_extendR",
+    "p_elbowR",
+    "p_twistR",
+    "p_lidR",
+    "p_returnR",
+    "p_handR",
+    "p_wristR",
+    "p_fingersR",
+    "p_bridge",
+    "p_lower",
+    "p_waist",
+    "p_belt",
+    "p_hipL",
+    "p_splayL",
+    "p_thighL",
+    "p_kneeL",
+    "p_shinL",
+    "p_slideL",
+    "p_ventL",
+    "p_rockL",
+    "p_toeL",
+    "p_heelL",
+    "p_fenderL",
+    "p_sideL",
+    "v_rearRollL",
+    "p_wingL",
+    "p_tailL",
+    "p_hipR",
+    "p_splayR",
+    "p_thighR",
+    "p_kneeR",
+    "p_shinR",
+    "p_slideR",
+    "p_ventR",
+    "p_rockR",
+    "p_toeR",
+    "p_heelR",
+    "p_fenderR",
+    "p_sideR",
+    "v_rearRollR",
+    "p_wingR",
+    "p_tailR"
+  ],
+  "base_quat_wxyz": {
+    "robot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "truck": [
+      0.7071067811865476,
+      0.7071067811865476,
+      0.0,
+      0.0
+    ]
+  },
+  "root_z_m": {
+    "robot": 0.0978925471748318,
+    "truck": 0.015368464215537827
+  },
+  "recovery_quat_wxyz": [
+    [
+      0.7071067811865476,
+      0.7071067811865476,
+      0,
+      0
+    ],
+    [
+      0.7071067811865476,
+      -0.7071067811865476,
+      0,
+      0
+    ],
+    [
+      0.7071067811865476,
+      0,
+      0.7071067811865476,
+      0
+    ],
+    [
+      0.7071067811865476,
+      0,
+      -0.7071067811865476,
+      0
+    ]
+  ],
+  "wheel_radius_m": 0.009913397076517613,
+  "motors": {
+    "hinge_rad_s": 8.434697917270025,
+    "slide_m_s": 0.056907787890921505,
+    "slew_fraction": 0.75,
+    "wheel_rad_s": 337.38791669080103,
+    "wheel_nm": 0.0312591965103
+  },
+  "wheels": [
+    "v_frontRollL",
+    "v_frontRollR",
+    "v_rearRollL",
+    "v_rearRollR"
+  ],
+  "steering": [
+    "p_steer_frontL",
+    "p_steer_frontR"
+  ],
+  "contacts": {
+    "feet": [
+      "toe",
+      "heel",
+      "rock"
+    ],
+    "left_suffix": "L",
+    "hands": [
+      "hand",
+      "wrist",
+      "fingers"
+    ]
+  },
+  "active": {
+    "robot": [
+      "p_neckYaw",
+      "p_nod",
+      "p_reachL",
+      "p_raiseL",
+      "p_elbowL",
+      "p_twistL",
+      "p_wristL",
+      "p_fingersL",
+      "p_reachR",
+      "p_raiseR",
+      "p_elbowR",
+      "p_twistR",
+      "p_wristR",
+      "p_fingersR",
+      "p_waist",
+      "p_hipL",
+      "p_splayL",
+      "p_thighL",
+      "p_kneeL",
+      "p_rockL",
+      "p_toeL",
+      "p_hipR",
+      "p_splayR",
+      "p_thighR",
+      "p_kneeR",
+      "p_rockR",
+      "p_toeR"
+    ],
+    "truck": [
+      "p_steer_frontL",
+      "v_frontRollL",
+      "p_steer_frontR",
+      "v_frontRollR",
+      "v_rearRollL",
+      "v_rearRollR"
+    ],
+    "transform": "all"
+  },
+  "nominal": {
+    "robot": {
+      "p_nose": 0.0,
+      "p_neckYaw": 0.0,
+      "p_nod": 0.0,
+      "p_head": 0.0,
+      "p_bogieL": 0.0,
+      "p_steer_frontL": 0.0,
+      "p_bogieR": 0.0,
+      "p_steer_frontR": 0.0,
+      "p_roof": 0.0,
+      "p_glassL": 0.0,
+      "p_glassR": 0.0,
+      "p_armL": 0.0,
+      "p_swingL": 0.0,
+      "p_reachL": 0.0,
+      "p_raiseL": 0.0,
+      "p_extendL": 0.0,
+      "p_elbowL": 0.0,
+      "p_twistL": 0.0,
+      "p_lidL": 0.0,
+      "p_returnL": 0.0,
+      "p_handL": 0.0,
+      "p_wristL": 0.0,
+      "p_fingersL": 0.0,
+      "p_armR": 0.0,
+      "p_swingR": 0.0,
+      "p_reachR": 0.0,
+      "p_raiseR": 0.0,
+      "p_extendR": 0.0,
+      "p_elbowR": 0.0,
+      "p_twistR": 0.0,
+      "p_lidR": 0.0,
+      "p_returnR": 0.0,
+      "p_handR": 0.0,
+      "p_wristR": 0.0,
+      "p_fingersR": 0.0,
+      "p_bridge": 0.0,
+      "p_lower": 0.0,
+      "p_waist": 0.0,
+      "p_belt": 0.0,
+      "p_hipL": 0.0,
+      "p_splayL": 0.0,
+      "p_thighL": 0.0,
+      "p_kneeL": 0.0,
+      "p_shinL": 0.0,
+      "p_slideL": 0.0,
+      "p_ventL": 0.0,
+      "p_rockL": 0.0,
+      "p_toeL": 0.0,
+      "p_heelL": 0.0,
+      "p_fenderL": 0.0,
+      "p_sideL": 0.0,
+      "p_wingL": 0.0,
+      "p_tailL": 0.0,
+      "p_hipR": 0.0,
+      "p_splayR": 0.0,
+      "p_thighR": 0.0,
+      "p_kneeR": 0.0,
+      "p_shinR": 0.0,
+      "p_slideR": 0.0,
+      "p_ventR": 0.0,
+      "p_rockR": 0.0,
+      "p_toeR": 0.0,
+      "p_heelR": 0.0,
+      "p_fenderR": 0.0,
+      "p_sideR": 0.0,
+      "p_wingR": 0.0,
+      "p_tailR": 0.0,
+      "v_frontRollL": 0.0,
+      "v_frontRollR": 0.0,
+      "v_rearRollL": 0.0,
+      "v_rearRollR": 0.0
+    },
+    "truck": {
+      "p_nose": -2.7401669256310974,
+      "p_neckYaw": 0.0,
+      "p_nod": 0.0,
+      "p_head": 1.6231562043547265,
+      "p_bogieL": 1.5707963267948966,
+      "p_steer_frontL": 0.0,
+      "p_bogieR": -1.5707963267948966,
+      "p_steer_frontR": 0.0,
+      "p_roof": 0.039502618736804995,
+      "p_glassL": 1.9198621771937625,
+      "p_glassR": -1.9198621771937625,
+      "p_armL": -1.5882496193148399,
+      "p_swingL": -1.6406094968746698,
+      "p_reachL": 0.0,
+      "p_raiseL": 3.141592653589793,
+      "p_extendL": 2.0943951023931953,
+      "p_elbowL": -2.0943951023931957,
+      "p_twistL": 1.5707963267948966,
+      "p_lidL": 0.0,
+      "p_returnL": 0.027572197858016154,
+      "p_handL": 3.141592653589793,
+      "p_wristL": 0.0,
+      "p_fingersL": 0.0,
+      "p_armR": 1.5882496193148399,
+      "p_swingR": 1.6406094968746698,
+      "p_reachR": 0.0,
+      "p_raiseR": 3.141592653589793,
+      "p_extendR": -2.0943951023931953,
+      "p_elbowR": 2.0943951023931957,
+      "p_twistR": -1.5707963267948966,
+      "p_lidR": 0.0,
+      "p_returnR": 0.027572197858016154,
+      "p_handR": -3.141592653589793,
+      "p_wristR": 0.0,
+      "p_fingersR": 0.0,
+      "p_bridge": -1.3962634015954636,
+      "p_lower": 1.3962634015954636,
+      "p_waist": 0.0,
+      "p_belt": -3.141592653589793,
+      "p_hipL": 0.0,
+      "p_splayL": -0.15707963267948966,
+      "p_thighL": 0.0,
+      "p_kneeL": 0.0,
+      "p_shinL": -3.141592653589793,
+      "p_slideL": 3.141592653589793,
+      "p_ventL": -1.6057029118347832,
+      "p_rockL": -0.15707963267948963,
+      "p_toeL": 1.5707963267948966,
+      "p_heelL": -3.141592653589793,
+      "p_fenderL": -3.141592653589793,
+      "p_sideL": 1.6580627893946132,
+      "p_wingL": 0.0,
+      "p_tailL": 1.5707963267948963,
+      "p_hipR": 0.0,
+      "p_splayR": 0.15707963267948966,
+      "p_thighR": 0.0,
+      "p_kneeR": 0.0,
+      "p_shinR": -3.141592653589793,
+      "p_slideR": 3.141592653589793,
+      "p_ventR": 1.6057029118347832,
+      "p_rockR": 0.15707963267948963,
+      "p_toeR": 1.5707963267948966,
+      "p_heelR": -3.141592653589793,
+      "p_fenderR": -3.141592653589793,
+      "p_sideR": -1.6580627893946132,
+      "p_wingR": 0.0,
+      "p_tailR": 1.5707963267948963,
+      "v_frontRollL": 0.0,
+      "v_frontRollR": 0.0,
+      "v_rearRollL": 0.0,
+      "v_rearRollR": 0.0
+    }
+  },
+  "gait_period": 24,
+  "commands": {
+    "walk": [
+      0.04,
+      0.015,
+      0.3
+    ],
+    "run": [
+      0.25,
+      0.02,
+      0.35
+    ],
+    "drive": [
+      0.55,
+      0,
+      0.45
+    ]
+  }
+}

@@ -1,0 +1,1620 @@
+{
+  "name": "mp10",
+  "directory": "mp10_optimusPrime",
+  "assets": {
+    "proxy": "mjcf/unified_proxy.xml",
+    "full": "mjcf/unified_full.xml",
+    "terrain": "mjcf/unified_terrain.xml",
+    "routes": "routes/hard.json",
+    "full_ramp": "mjcf/unified_full_ramp.xml",
+    "detents": "routes/detents.json"
+  },
+  "research_assets": {
+    "proxy": "unified_proxy_v2_2.xml",
+    "full": "unified_full_v2_2.xml",
+    "terrain": "unified_terrain_v2_2.xml",
+    "full_ramp": "unified_full_ramp_v2_2.xml",
+    "detents": "detents.json",
+    "routes": "routes.json"
+  },
+  "control_hz": 50,
+  "physics_hz": 1000,
+  "base_quat_wxyz": {
+    "robot": [
+      0.707106781187,
+      0.707106781187,
+      0,
+      0
+    ],
+    "truck": [
+      0.707106781187,
+      0.707106781187,
+      0,
+      0
+    ]
+  },
+  "root_z_m": {
+    "robot": 0.1404,
+    "truck": 0.01305
+  },
+  "recovery_quat_wxyz": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0.70710678,
+      0,
+      0.70710678,
+      0
+    ],
+    [
+      0.70710678,
+      0,
+      -0.70710678,
+      0
+    ]
+  ],
+  "wheel_radius_m": 0.013013,
+  "motors": {
+    "hinge_rad_s": 8,
+    "slide_m_s": 0.06,
+    "slew_fraction": 0.75,
+    "wheel_rad_s": 320,
+    "wheel_nm": 0.15
+  },
+  "actuator_order": [
+    "p_back",
+    "p_head",
+    "p_neckYaw",
+    "p_nod",
+    "p_earR",
+    "p_earL",
+    "p_doorR",
+    "p_mirrorR",
+    "p_doorL",
+    "p_mirrorL",
+    "p_rail",
+    "p_trunnionY",
+    "p_trunnionZ",
+    "p_nose",
+    "p_hatch",
+    "p_bumper",
+    "p_catchPin",
+    "p_pitch",
+    "p_lowerLink",
+    "p_dockZ",
+    "p_dockX",
+    "p_belly",
+    "p_waist",
+    "p_hipR",
+    "p_splayR",
+    "p_thighR",
+    "p_kneeR",
+    "p_slideR",
+    "p_latchR",
+    "p_guideR",
+    "p_ventR",
+    "p_tankR",
+    "p_guardR",
+    "p_shieldSlideR",
+    "p_rockR",
+    "p_ankleR",
+    "p_pinchR",
+    "p_toeR",
+    "p_heelR",
+    "p_hipL",
+    "p_splayL",
+    "p_thighL",
+    "p_kneeL",
+    "p_slideL",
+    "p_latchL",
+    "p_guideL",
+    "p_ventL",
+    "p_tankL",
+    "p_guardL",
+    "p_shieldSlideL",
+    "p_rockL",
+    "p_ankleL",
+    "p_pinchL",
+    "p_toeL",
+    "p_heelL",
+    "p_frontR",
+    "p_wheelRollR",
+    "p_liftR",
+    "p_lampR",
+    "p_lampFoldR",
+    "p_cornerR",
+    "p_frontL",
+    "p_wheelRollL",
+    "p_liftL",
+    "p_lampL",
+    "p_lampFoldL",
+    "p_cornerL",
+    "p_armR",
+    "p_swingR",
+    "p_insetR",
+    "p_raiseR",
+    "p_socketR",
+    "p_reachR",
+    "p_stackR",
+    "p_twistR",
+    "p_cuffR",
+    "p_elbowR",
+    "p_coverRailR",
+    "p_flapR",
+    "p_lidR",
+    "p_handR",
+    "p_wristR",
+    "p_fingersR",
+    "p_indexR",
+    "p_tipR",
+    "p_armL",
+    "p_swingL",
+    "p_insetL",
+    "p_raiseL",
+    "p_socketL",
+    "p_reachL",
+    "p_stackL",
+    "p_twistL",
+    "p_cuffL",
+    "p_elbowL",
+    "p_coverRailL",
+    "p_flapL",
+    "p_lidL",
+    "p_handL",
+    "p_wristL",
+    "p_fingersL",
+    "p_indexL",
+    "p_tipL",
+    "v_axle_rearR0",
+    "v_axle_rearR1",
+    "v_axle_rearL0",
+    "v_axle_rearL1",
+    "p_steer_frontR",
+    "v_axle_frontR",
+    "p_steer_frontL",
+    "v_axle_frontL"
+  ],
+  "wheels": [
+    "v_axle_rearR0",
+    "v_axle_rearR1",
+    "v_axle_rearL0",
+    "v_axle_rearL1",
+    "v_axle_frontR",
+    "v_axle_frontL"
+  ],
+  "steering": [
+    "p_steer_frontR",
+    "p_steer_frontL"
+  ],
+  "contacts": {
+    "feet": [
+      "toe",
+      "heel",
+      "ankle",
+      "pinch"
+    ],
+    "left_suffix": "L",
+    "hands": [
+      "hand",
+      "wrist",
+      "fingers",
+      "index",
+      "tip"
+    ]
+  },
+  "active": {
+    "robot": [
+      "p_neckYaw",
+      "p_nod",
+      "p_waist",
+      "p_hipR",
+      "p_splayR",
+      "p_thighR",
+      "p_kneeR",
+      "p_rockR",
+      "p_ankleR",
+      "p_hipL",
+      "p_splayL",
+      "p_thighL",
+      "p_kneeL",
+      "p_rockL",
+      "p_ankleL",
+      "p_raiseR",
+      "p_reachR",
+      "p_twistR",
+      "p_elbowR",
+      "p_wristR",
+      "p_fingersR",
+      "p_indexR",
+      "p_tipR",
+      "p_raiseL",
+      "p_reachL",
+      "p_twistL",
+      "p_elbowL",
+      "p_wristL",
+      "p_fingersL",
+      "p_indexL",
+      "p_tipL"
+    ],
+    "truck": [
+      "v_axle_rearR0",
+      "v_axle_rearR1",
+      "v_axle_rearL0",
+      "v_axle_rearL1",
+      "p_steer_frontR",
+      "v_axle_frontR",
+      "p_steer_frontL",
+      "v_axle_frontL"
+    ],
+    "transform": "all"
+  },
+  "nominal": {
+    "robot": {
+      "p_back": 0.0,
+      "p_head": 0.0,
+      "p_neckYaw": 0.0,
+      "p_nod": 0.0,
+      "p_earR": 0.0,
+      "p_earL": 0.0,
+      "p_doorR": 0.0,
+      "p_mirrorR": 0.0,
+      "p_doorL": 0.0,
+      "p_mirrorL": 0.0,
+      "p_rail": 0.0,
+      "p_trunnionY": 0.0,
+      "p_trunnionZ": 0.0,
+      "p_nose": 0.0,
+      "p_hatch": 0.0,
+      "p_bumper": 0.0,
+      "p_catchPin": 0.0,
+      "p_pitch": 0.0,
+      "p_lowerLink": 0.0,
+      "p_dockZ": 0.0,
+      "p_dockX": 0.0,
+      "p_belly": 0.0,
+      "p_waist": 0.0,
+      "p_hipR": 0.0,
+      "p_splayR": 0.0,
+      "p_thighR": 0.0,
+      "p_kneeR": 0.0,
+      "p_slideR": 0.0,
+      "p_latchR": 0.0,
+      "p_guideR": 0.0,
+      "p_ventR": 0.0,
+      "p_tankR": 0.0,
+      "p_guardR": 0.0,
+      "p_shieldSlideR": 0.0,
+      "p_rockR": 0.0,
+      "p_ankleR": 0.0,
+      "p_pinchR": 0.0,
+      "p_toeR": 0.0,
+      "p_heelR": 0.0,
+      "p_hipL": 0.0,
+      "p_splayL": 0.0,
+      "p_thighL": 0.0,
+      "p_kneeL": 0.0,
+      "p_slideL": 0.0,
+      "p_latchL": 0.0,
+      "p_guideL": 0.0,
+      "p_ventL": 0.0,
+      "p_tankL": 0.0,
+      "p_guardL": 0.0,
+      "p_shieldSlideL": 0.0,
+      "p_rockL": 0.0,
+      "p_ankleL": 0.0,
+      "p_pinchL": 0.0,
+      "p_toeL": 0.0,
+      "p_heelL": 0.0,
+      "p_frontR": 0.0,
+      "p_wheelRollR": 0.0,
+      "p_liftR": 0.0,
+      "p_lampR": 0.0,
+      "p_lampFoldR": 0.0,
+      "p_cornerR": 0.0,
+      "p_frontL": 0.0,
+      "p_wheelRollL": 0.0,
+      "p_liftL": 0.0,
+      "p_lampL": 0.0,
+      "p_lampFoldL": 0.0,
+      "p_cornerL": 0.0,
+      "p_armR": 0.0,
+      "p_swingR": 0.0,
+      "p_insetR": 0.0,
+      "p_raiseR": 0.0,
+      "p_socketR": 0.0,
+      "p_reachR": 0.0,
+      "p_stackR": 0.0,
+      "p_twistR": 0.0,
+      "p_cuffR": 0.0,
+      "p_elbowR": 0.0,
+      "p_coverRailR": 0.0,
+      "p_flapR": 0.0,
+      "p_lidR": 0.0,
+      "p_handR": 0.0,
+      "p_wristR": 0.0,
+      "p_fingersR": 0.0,
+      "p_indexR": 0.0,
+      "p_tipR": 0.0,
+      "p_armL": 0.0,
+      "p_swingL": 0.0,
+      "p_insetL": 0.0,
+      "p_raiseL": 0.0,
+      "p_socketL": 0.0,
+      "p_reachL": 0.0,
+      "p_stackL": 0.0,
+      "p_twistL": 0.0,
+      "p_cuffL": 0.0,
+      "p_elbowL": 0.0,
+      "p_coverRailL": 0.0,
+      "p_flapL": 0.0,
+      "p_lidL": 0.0,
+      "p_handL": 0.0,
+      "p_wristL": 0.0,
+      "p_fingersL": 0.0,
+      "p_indexL": 0.0,
+      "p_tipL": 0.0,
+      "p_steer_frontR": 0.0,
+      "p_steer_frontL": 0.0,
+      "v_axle_rearR0": 0.0,
+      "v_axle_rearR1": 0.0,
+      "v_axle_rearL0": 0.0,
+      "v_axle_rearL1": 0.0,
+      "v_axle_frontR": 0.0,
+      "v_axle_frontL": 0.0
+    },
+    "truck": {
+      "p_back": 0.0,
+      "p_head": 3.141592653589793,
+      "p_neckYaw": 0.0,
+      "p_nod": 0.0,
+      "p_earR": 0.0,
+      "p_earL": 0.0,
+      "p_doorR": 0.0,
+      "p_mirrorR": 1.5707963267948966,
+      "p_doorL": 0.0,
+      "p_mirrorL": -1.5707963267948966,
+      "p_rail": 0.0117909,
+      "p_trunnionY": -0.023649999999999997,
+      "p_trunnionZ": 0.030832999999999996,
+      "p_nose": 1.5707963267948966,
+      "p_hatch": -1.5707963267948966,
+      "p_bumper": -1.5707963267948966,
+      "p_catchPin": 0.005104,
+      "p_pitch": 1.3962634015954636,
+      "p_lowerLink": 0.17453292519943295,
+      "p_dockZ": -0.0055439999999999994,
+      "p_dockX": -0.20943951023931953,
+      "p_belly": 0.20943951023931953,
+      "p_waist": -3.141592653589793,
+      "p_hipR": 0.0,
+      "p_splayR": 0.05689773361501515,
+      "p_thighR": 0.0,
+      "p_kneeR": 0.0,
+      "p_slideR": 0.05381199999999999,
+      "p_latchR": 0.0,
+      "p_guideR": 0.0,
+      "p_ventR": 4.71238898038469,
+      "p_tankR": 0.020482,
+      "p_guardR": -1.5707963267948966,
+      "p_shieldSlideR": 0.0029369999999999986,
+      "p_rockR": -0.05689773361501515,
+      "p_ankleR": 0.0,
+      "p_pinchR": 0.0011879999999999998,
+      "p_toeR": 1.5707963267948966,
+      "p_heelR": -2.7576202181510405,
+      "p_hipL": 0.0,
+      "p_splayL": -0.05689773361501515,
+      "p_thighL": 0.0,
+      "p_kneeL": 0.0,
+      "p_slideL": 0.05381199999999999,
+      "p_latchL": 0.0,
+      "p_guideL": 0.0,
+      "p_ventL": -4.71238898038469,
+      "p_tankL": 0.020482,
+      "p_guardL": 1.5707963267948966,
+      "p_shieldSlideL": -0.0029369999999999986,
+      "p_rockL": 0.05689773361501515,
+      "p_ankleL": 0.0,
+      "p_pinchL": -0.0011879999999999998,
+      "p_toeL": 1.5707963267948966,
+      "p_heelL": -2.7576202181510405,
+      "p_frontR": 1.5707963267948966,
+      "p_wheelRollR": -3.141592653589793,
+      "p_liftR": -1.5707963267948966,
+      "p_lampR": -1.5707963267948966,
+      "p_lampFoldR": 1.5707963267948966,
+      "p_cornerR": 1.5707963267948966,
+      "p_frontL": -1.5707963267948966,
+      "p_wheelRollL": -3.141592653589793,
+      "p_liftL": 1.5707963267948966,
+      "p_lampL": 1.5707963267948966,
+      "p_lampFoldL": -1.5707963267948966,
+      "p_cornerL": -1.5707963267948966,
+      "p_armR": -0.016059999999999998,
+      "p_swingR": -1.5707963267948966,
+      "p_insetR": -0.011670999999999999,
+      "p_raiseR": 0.0,
+      "p_socketR": 0.0,
+      "p_reachR": 0.0,
+      "p_stackR": -0.005489000000000001,
+      "p_twistR": 1.5707963267948966,
+      "p_cuffR": 0.008019,
+      "p_elbowR": -1.5707963267948966,
+      "p_coverRailR": 0.001408,
+      "p_flapR": -3.0892327760299634,
+      "p_lidR": 0.0,
+      "p_handR": -3.141592653589793,
+      "p_wristR": 0.0,
+      "p_fingersR": 0.0,
+      "p_indexR": 0.0,
+      "p_tipR": 0.0,
+      "p_armL": -0.016059999999999998,
+      "p_swingL": 1.5707963267948966,
+      "p_insetL": -0.011670999999999999,
+      "p_raiseL": 0.0,
+      "p_socketL": 0.0,
+      "p_reachL": 0.0,
+      "p_stackL": -0.005489000000000001,
+      "p_twistL": -1.5707963267948966,
+      "p_cuffL": 0.008019,
+      "p_elbowL": -1.5707963267948966,
+      "p_coverRailL": 0.001408,
+      "p_flapL": 3.0892327760299634,
+      "p_lidL": 0.0,
+      "p_handL": -3.141592653589793,
+      "p_wristL": 0.0,
+      "p_fingersL": 0.0,
+      "p_indexL": 0.0,
+      "p_tipL": 0.0,
+      "p_steer_frontR": 0.0,
+      "p_steer_frontL": 0.0,
+      "v_axle_rearR0": 0.0,
+      "v_axle_rearR1": 0.0,
+      "v_axle_rearL0": 0.0,
+      "v_axle_rearL1": 0.0,
+      "v_axle_frontR": 0.0,
+      "v_axle_frontL": 0.0
+    }
+  },
+  "observation_version": "2.3",
+  "gait_period": 24,
+  "commands": {
+    "walk": [
+      0.05,
+      0.02,
+      0.3
+    ],
+    "run": [
+      0.44,
+      0.025,
+      0.35
+    ],
+    "drive": [
+      4.15,
+      0,
+      0.46
+    ]
+  },
+  "asset_version": "2.2",
+  "contact_whitelist": {
+    "robot": [
+      "feet"
+    ],
+    "truck": [
+      "wheels"
+    ],
+    "transform": [
+      "feet",
+      "hands",
+      "wheels"
+    ],
+    "recovery": "unrestricted during recovery"
+  },
+  "joint_groups": {
+    "body": [
+      "p_back",
+      "p_head",
+      "p_neckYaw",
+      "p_nod",
+      "p_earR",
+      "p_earL",
+      "p_doorR",
+      "p_mirrorR",
+      "p_doorL",
+      "p_mirrorL",
+      "p_rail",
+      "p_trunnionY",
+      "p_trunnionZ",
+      "p_nose",
+      "p_hatch",
+      "p_bumper",
+      "p_catchPin",
+      "p_pitch",
+      "p_lowerLink",
+      "p_dockZ",
+      "p_dockX",
+      "p_belly",
+      "p_waist",
+      "p_hipR",
+      "p_splayR",
+      "p_thighR",
+      "p_kneeR",
+      "p_slideR",
+      "p_latchR",
+      "p_guideR",
+      "p_ventR",
+      "p_tankR",
+      "p_guardR",
+      "p_shieldSlideR",
+      "p_rockR",
+      "p_ankleR",
+      "p_pinchR",
+      "p_toeR",
+      "p_heelR",
+      "p_hipL",
+      "p_splayL",
+      "p_thighL",
+      "p_kneeL",
+      "p_slideL",
+      "p_latchL",
+      "p_guideL",
+      "p_ventL",
+      "p_tankL",
+      "p_guardL",
+      "p_shieldSlideL",
+      "p_rockL",
+      "p_ankleL",
+      "p_pinchL",
+      "p_toeL",
+      "p_heelL",
+      "p_frontR",
+      "p_wheelRollR",
+      "p_liftR",
+      "p_lampR",
+      "p_lampFoldR",
+      "p_cornerR",
+      "p_frontL",
+      "p_wheelRollL",
+      "p_liftL",
+      "p_lampL",
+      "p_lampFoldL",
+      "p_cornerL",
+      "p_armR",
+      "p_swingR",
+      "p_insetR",
+      "p_raiseR",
+      "p_socketR",
+      "p_reachR",
+      "p_stackR",
+      "p_twistR",
+      "p_cuffR",
+      "p_elbowR",
+      "p_coverRailR",
+      "p_flapR",
+      "p_lidR",
+      "p_handR",
+      "p_wristR",
+      "p_fingersR",
+      "p_indexR",
+      "p_tipR",
+      "p_armL",
+      "p_swingL",
+      "p_insetL",
+      "p_raiseL",
+      "p_socketL",
+      "p_reachL",
+      "p_stackL",
+      "p_twistL",
+      "p_cuffL",
+      "p_elbowL",
+      "p_coverRailL",
+      "p_flapL",
+      "p_lidL",
+      "p_handL",
+      "p_wristL",
+      "p_fingersL",
+      "p_indexL",
+      "p_tipL"
+    ],
+    "steering": [
+      "p_steer_frontR",
+      "p_steer_frontL"
+    ],
+    "wheels": [
+      "v_axle_rearR0",
+      "v_axle_rearR1",
+      "v_axle_rearL0",
+      "v_axle_rearL1",
+      "v_axle_frontR",
+      "v_axle_frontL"
+    ]
+  },
+  "actuator_limits": {
+    "p_back": {
+      "joint": "back",
+      "target": [
+        -1.67551608191,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_head": {
+      "joint": "head",
+      "target": [
+        0.0,
+        3.14159265359
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_neckYaw": {
+      "joint": "neckYaw",
+      "target": [
+        -1.57079632679,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_nod": {
+      "joint": "nod",
+      "target": [
+        -0.418879020479,
+        0.418879020479
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_earR": {
+      "joint": "earR",
+      "target": [
+        -0.698131700798,
+        0.698131700798
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_earL": {
+      "joint": "earL",
+      "target": [
+        -0.698131700798,
+        0.698131700798
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_doorR": {
+      "joint": "doorR",
+      "target": [
+        -1.72787595947,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_mirrorR": {
+      "joint": "mirrorR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_doorL": {
+      "joint": "doorL",
+      "target": [
+        0.0,
+        1.72787595947
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_mirrorL": {
+      "joint": "mirrorL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_rail": {
+      "joint": "rail",
+      "target": [
+        0.0,
+        0.013101
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_trunnionY": {
+      "joint": "trunnionY",
+      "target": [
+        -0.02365,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_trunnionZ": {
+      "joint": "trunnionZ",
+      "target": [
+        0.0,
+        0.030833
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_nose": {
+      "joint": "nose",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_hatch": {
+      "joint": "hatch",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_bumper": {
+      "joint": "bumper",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_catchPin": {
+      "joint": "catchPin",
+      "target": [
+        0.0,
+        0.005104
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_pitch": {
+      "joint": "pitch",
+      "target": [
+        0.0,
+        1.3962634016
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_lowerLink": {
+      "joint": "lowerLink",
+      "target": [
+        0.0,
+        0.174532925199
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_dockZ": {
+      "joint": "dockZ",
+      "target": [
+        -0.005544,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_dockX": {
+      "joint": "dockX",
+      "target": [
+        -0.209439510239,
+        0.0
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_belly": {
+      "joint": "belly",
+      "target": [
+        0.0,
+        0.209439510239
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_waist": {
+      "joint": "waist",
+      "target": [
+        -3.14159265359,
+        3.14159265359
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_hipR": {
+      "joint": "hipR",
+      "target": [
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_splayR": {
+      "joint": "splayR",
+      "target": [
+        -0.2617993877991494,
+        0.10471975511965978
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_thighR": {
+      "joint": "thighR",
+      "target": [
+        -0.994837673637,
+        0.994837673637
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_kneeR": {
+      "joint": "kneeR",
+      "target": [
+        -1.5707963267948966,
+        0.916297857297
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_slideR": {
+      "joint": "slideR",
+      "target": [
+        -2.44249065418e-18,
+        0.053812
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_latchR": {
+      "joint": "latchR",
+      "target": [
+        0.0,
+        0.002541
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_guideR": {
+      "joint": "guideR",
+      "target": [
+        0.0,
+        0.001144
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_ventR": {
+      "joint": "ventR",
+      "target": [
+        0.0,
+        4.71238898038
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_tankR": {
+      "joint": "tankR",
+      "target": [
+        0.0,
+        0.020482
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_guardR": {
+      "joint": "guardR",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_shieldSlideR": {
+      "joint": "shieldSlideR",
+      "target": [
+        -0.012672,
+        0.002937
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_rockR": {
+      "joint": "rockR",
+      "target": [
+        -0.2617993877991494,
+        0.2617993877991494
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_ankleR": {
+      "joint": "ankleR",
+      "target": [
+        -0.427605666739,
+        0.427605666739
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_pinchR": {
+      "joint": "pinchR",
+      "target": [
+        0.0,
+        0.001188
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_toeR": {
+      "joint": "toeR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_heelR": {
+      "joint": "heelR",
+      "target": [
+        -2.75762021815,
+        0.0
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_hipL": {
+      "joint": "hipL",
+      "target": [
+        -1.5707963267948966,
+        1.5707963267948966
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_splayL": {
+      "joint": "splayL",
+      "target": [
+        -0.10471975511965978,
+        0.2617993877991494
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_thighL": {
+      "joint": "thighL",
+      "target": [
+        -0.994837673637,
+        0.994837673637
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_kneeL": {
+      "joint": "kneeL",
+      "target": [
+        -1.5707963267948966,
+        0.916297857297
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_slideL": {
+      "joint": "slideL",
+      "target": [
+        -2.44249065418e-18,
+        0.053812
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_latchL": {
+      "joint": "latchL",
+      "target": [
+        0.0,
+        0.002541
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_guideL": {
+      "joint": "guideL",
+      "target": [
+        0.0,
+        0.001144
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_ventL": {
+      "joint": "ventL",
+      "target": [
+        -4.71238898038,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_tankL": {
+      "joint": "tankL",
+      "target": [
+        0.0,
+        0.020482
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_guardL": {
+      "joint": "guardL",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_shieldSlideL": {
+      "joint": "shieldSlideL",
+      "target": [
+        -0.002937,
+        0.012672
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_rockL": {
+      "joint": "rockL",
+      "target": [
+        -0.2617993877991494,
+        0.2617993877991494
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_ankleL": {
+      "joint": "ankleL",
+      "target": [
+        -0.427605666739,
+        0.427605666739
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_pinchL": {
+      "joint": "pinchL",
+      "target": [
+        -0.001188,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_toeL": {
+      "joint": "toeL",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_heelL": {
+      "joint": "heelL",
+      "target": [
+        -2.75762021815,
+        0.0
+      ],
+      "peak_force_or_torque": 0.25
+    },
+    "p_frontR": {
+      "joint": "frontR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_wheelRollR": {
+      "joint": "wheelRollR",
+      "target": [
+        -3.14159265359,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_liftR": {
+      "joint": "liftR",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lampR": {
+      "joint": "lampR",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lampFoldR": {
+      "joint": "lampFoldR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_cornerR": {
+      "joint": "cornerR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_frontL": {
+      "joint": "frontL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_wheelRollL": {
+      "joint": "wheelRollL",
+      "target": [
+        -3.14159265359,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_liftL": {
+      "joint": "liftL",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lampL": {
+      "joint": "lampL",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lampFoldL": {
+      "joint": "lampFoldL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_cornerL": {
+      "joint": "cornerL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_armR": {
+      "joint": "armR",
+      "target": [
+        -0.01606,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_swingR": {
+      "joint": "swingR",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_insetR": {
+      "joint": "insetR",
+      "target": [
+        -0.011671,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_raiseR": {
+      "joint": "raiseR",
+      "target": [
+        -1.91986217719,
+        1.91986217719
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_socketR": {
+      "joint": "socketR",
+      "target": [
+        -0.079,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_reachR": {
+      "joint": "reachR",
+      "target": [
+        -0.785398163397,
+        0.785398163397
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_stackR": {
+      "joint": "stackR",
+      "target": [
+        -0.005489,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_twistR": {
+      "joint": "twistR",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_cuffR": {
+      "joint": "cuffR",
+      "target": [
+        0.0,
+        0.008019
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_elbowR": {
+      "joint": "elbowR",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_coverRailR": {
+      "joint": "coverRailR",
+      "target": [
+        0.0,
+        0.001408
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_flapR": {
+      "joint": "flapR",
+      "target": [
+        -3.08923277603,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lidR": {
+      "joint": "lidR",
+      "target": [
+        0.0,
+        1.83259571459
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_handR": {
+      "joint": "handR",
+      "target": [
+        -3.14159265359,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_wristR": {
+      "joint": "wristR",
+      "target": [
+        -1.57079632679,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_fingersR": {
+      "joint": "fingersR",
+      "target": [
+        -1.1344640138,
+        1.1344640138
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_indexR": {
+      "joint": "indexR",
+      "target": [
+        -1.23918376892,
+        1.23918376892
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_tipR": {
+      "joint": "tipR",
+      "target": [
+        -1.06465084372,
+        1.06465084372
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_armL": {
+      "joint": "armL",
+      "target": [
+        -0.01606,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_swingL": {
+      "joint": "swingL",
+      "target": [
+        0.0,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_insetL": {
+      "joint": "insetL",
+      "target": [
+        -0.011671,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_raiseL": {
+      "joint": "raiseL",
+      "target": [
+        -1.91986217719,
+        1.91986217719
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_socketL": {
+      "joint": "socketL",
+      "target": [
+        0.0,
+        0.079
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_reachL": {
+      "joint": "reachL",
+      "target": [
+        -0.785398163397,
+        0.785398163397
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_stackL": {
+      "joint": "stackL",
+      "target": [
+        -0.005489,
+        0.0
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_twistL": {
+      "joint": "twistL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_cuffL": {
+      "joint": "cuffL",
+      "target": [
+        0.0,
+        0.008019
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_elbowL": {
+      "joint": "elbowL",
+      "target": [
+        -1.57079632679,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_coverRailL": {
+      "joint": "coverRailL",
+      "target": [
+        0.0,
+        0.001408
+      ],
+      "peak_force_or_torque": 10.0
+    },
+    "p_flapL": {
+      "joint": "flapL",
+      "target": [
+        0.0,
+        3.08923277603
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_lidL": {
+      "joint": "lidL",
+      "target": [
+        0.0,
+        1.83259571459
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_handL": {
+      "joint": "handL",
+      "target": [
+        -3.14159265359,
+        0.0
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_wristL": {
+      "joint": "wristL",
+      "target": [
+        -1.57079632679,
+        1.57079632679
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_fingersL": {
+      "joint": "fingersL",
+      "target": [
+        -1.1344640138,
+        1.1344640138
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_indexL": {
+      "joint": "indexL",
+      "target": [
+        -1.23918376892,
+        1.23918376892
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "p_tipL": {
+      "joint": "tipL",
+      "target": [
+        -1.06465084372,
+        1.06465084372
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "v_axle_rearR0": {
+      "joint": "axle_rearR0",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    },
+    "v_axle_rearR1": {
+      "joint": "axle_rearR1",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    },
+    "v_axle_rearL0": {
+      "joint": "axle_rearL0",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    },
+    "v_axle_rearL1": {
+      "joint": "axle_rearL1",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    },
+    "p_steer_frontR": {
+      "joint": "steer_frontR",
+      "target": [
+        -0.436332312999,
+        0.436332312999
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "v_axle_frontR": {
+      "joint": "axle_frontR",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    },
+    "p_steer_frontL": {
+      "joint": "steer_frontL",
+      "target": [
+        -0.436332312999,
+        0.436332312999
+      ],
+      "peak_force_or_torque": 0.075
+    },
+    "v_axle_frontL": {
+      "joint": "axle_frontL",
+      "target": [
+        -320.0,
+        320.0
+      ],
+      "peak_force_or_torque": 0.15
+    }
+  },
+  "observation": {
+    "total": 391,
+    "slices": {
+      "linear": [
+        0,
+        3
+      ],
+      "angular": [
+        3,
+        6
+      ],
+      "gravity": [
+        6,
+        9
+      ],
+      "position": [
+        9,
+        114
+      ],
+      "velocity": [
+        114,
+        225
+      ],
+      "last": [
+        225,
+        336
+      ],
+      "feet": [
+        336,
+        338
+      ],
+      "wheels": [
+        338,
+        344
+      ],
+      "mode": [
+        344,
+        348
+      ],
+      "shape": [
+        348,
+        351
+      ],
+      "command": [
+        351,
+        354
+      ],
+      "mask": [
+        354,
+        360
+      ],
+      "route": [
+        360,
+        361
+      ],
+      "terrain": [
+        361,
+        386
+      ],
+      "ramped": [
+        386,
+        389
+      ],
+      "gait": [
+        389,
+        391
+      ]
+    }
+  },
+  "action": {
+    "total": 111,
+    "bounded_joint_position": 105,
+    "wheel_velocity": 6,
+    "wheel_indices": [
+      103,
+      104,
+      105,
+      106,
+      108,
+      110
+    ],
+    "steering_indices": [
+      107,
+      109
+    ],
+    "ordering": "actuator_order",
+    "type": "absolute SI targets"
+  }
+}

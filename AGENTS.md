@@ -1,0 +1,1 @@
+When someone asks to explore or try this repository, follow [ReadmeAgents.md](docs/ReadmeAgents.md). For a new toy reconstruction use the [Video2Sim skill](.agents/skills/video2sim/SKILL.md). For a specific code change, work directly on that request.

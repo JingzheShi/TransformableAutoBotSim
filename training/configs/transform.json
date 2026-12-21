@@ -1,0 +1,8 @@
+{
+  "task": "transform",
+  "arch": "gru",
+  "worlds": 32,
+  "bc": 100,
+  "ppo": 400,
+  "horizon": 64
+}

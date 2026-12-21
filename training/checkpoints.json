@@ -1,0 +1,188 @@
+{
+  "release": "latest",
+  "robot": "mp10_optimusPrime",
+  "format": "TorchScript",
+  "interface": {
+    "version": "2.3",
+    "observation": 391,
+    "action": 111,
+    "control_hz": 50,
+    "physics_hz": 1000,
+    "layout": "models/mp10_optimusPrime/policy_interface.json",
+    "action_type": "absolute SI targets in actuator order"
+  },
+  "protocol": "Archived research evaluations before the plain shoulder panel edit. See the individual reports for commands, support rules and failures.",
+  "files": {
+    "run_v2.ts": {
+      "role": "teacher",
+      "source": "train/run/checkpoints/run_v2.ts",
+      "sha256": "53c7fbdb64356a98429a19f6ac044dc2e606d072faa69a3448316eed49884688",
+      "bytes": 149142,
+      "research_asset": "v2.2",
+      "input": "386 legacy values via tasim.policies.teachers.Expert",
+      "report": "training/reports/run.md",
+      "reported_results": {
+        "FULL_0.44_m_s": {
+          "passed": 50,
+          "trials": 50,
+          "mean_m_s": 0.4214
+        },
+        "held_out_proxy_switches": {
+          "PPO": 31,
+          "script_and_prior": 32,
+          "trials": 32
+        }
+      }
+    },
+    "drive_v2.ts": {
+      "role": "teacher",
+      "source": "train/drive_rl/checkpoints/drive_v2.ts",
+      "sha256": "f0a3bc36d5ae48ae53e7172aed8fc00f5a3cf44aa46d6f68f5d28ce41d90ae35",
+      "bytes": 12128,
+      "research_asset": "v2.1",
+      "input": "386 legacy values via tasim.policies.teachers.Expert",
+      "report": "training/reports/drive_rl.md",
+      "reported_results": {
+        "FULL_rolling_starts": {
+          "safe": 250,
+          "tracking_pass": 249,
+          "trials": 250
+        },
+        "speed_caps_m_s": {
+          "flat": 4.15,
+          "slope": 4.15,
+          "rough": 2.0,
+          "step": 1.75,
+          "ramp": 2.5
+        }
+      }
+    },
+    "transform_t1.ts": {
+      "role": "teacher",
+      "source": "train/transform/v2/logs/transform_t1.ts",
+      "sha256": "c970298e383a9d657c6751532e1e4db7319ba84ddaa743f6a1cffdc7f58ad632",
+      "bytes": 6600480,
+      "research_asset": "v2, retested on v2.2",
+      "input": "386 legacy values via tasim.policies.teachers.Expert",
+      "report": "training/reports/transform.md",
+      "reported_results": {
+        "Hard_T1_FULL": {
+          "strict_pass": 63,
+          "trials": 63,
+          "worst_peak_tilt_deg": 29.28
+        },
+        "Hard_T1_v2.2_proxy": {
+          "strict_pass": 63,
+          "trials": 63
+        }
+      }
+    },
+    "getup_v2.ts": {
+      "role": "teacher",
+      "source": "train/getup/getup_v2.ts",
+      "sha256": "7c7bfb7181ba66e3ec7fc07fa377543ee7ce3ccf9c4a1a5463986b73ca9a0583",
+      "bytes": 210608,
+      "research_asset": "v2.2",
+      "input": "391 (v2.3), 386 or 1071 values per frame",
+      "report": "training/reports/getup.md",
+      "reported_results": {
+        "Warp_FULL_8s": {
+          "trials": 250,
+          "stable_finish": 108,
+          "by_family": {
+            "prone": 50,
+            "side": 27,
+            "unfold": 17,
+            "supine": 8,
+            "sprawl": 6
+          }
+        },
+        "CPU_FULL_6s": {
+          "trials": 250,
+          "stable_finish": 95,
+          "by_family": {
+            "prone": 50,
+            "unfold": 16,
+            "side": 18,
+            "sprawl": 5,
+            "supine": 6
+          }
+        },
+        "RSI_source_starts": 101
+      },
+      "checkpoint": "catch160",
+      "task": "getup_v2"
+    },
+    "transform_t2.ts": {
+      "role": "teacher",
+      "source": "train/transform/transform_t2.ts",
+      "sha256": "93c5df3d48bcb587e7d62ce22f68b529fa12957d81d4193b7dc61a9cbb41dc2c",
+      "bytes": 1220664,
+      "research_asset": "v2.2",
+      "input": "386 via tasim.policies.teachers.Expert. T2 mode for frames 0-798, then robot hold with zero velocity for frames 799-1198. Keep state throughout.",
+      "report": "training/reports/transform.md",
+      "reported_results": {
+        "Warp_FULL_8s_getup": {
+          "trials": 30,
+          "stood": 30,
+          "peak_self_mm": 0.6046720147132874,
+          "stood_with_self_le_0_5_mm": 22,
+          "stood_without_self_contact": 0
+        },
+        "supine_comparison_only": {
+          "trials": 30,
+          "stood": 3,
+          "peak_self_mm": 1.3540265560150146,
+          "stood_with_self_le_0_5_mm": 2,
+          "stood_without_self_contact": 0
+        }
+      },
+      "source_commit": "c2ca89d",
+      "checkpoint": "T2a prone + catch160",
+      "task": "transform_t2"
+    },
+    "student_gru_t2.ts": {
+      "role": "student",
+      "source": "train/student_gru/student_gru_t2.ts",
+      "sha256": "3bfd259db2c92013f09d0170822344e5f80e13488c5e347588543ef292c0b8af",
+      "bytes": 29865371,
+      "research_asset": "v2.2",
+      "input": "391 (v2.3) to 111 absolute SI targets at 50 Hz. Keep the 1408-value GRU state across skill changes and reset only at episode boundaries. No external command ramp, gait clock or T2 handoff.",
+      "report": "training/reports/student_gru_t2.md",
+      "reported_results": {
+        "GPU_Warp_FULL": {
+          "trials_per_task": 30,
+          "run": 30,
+          "switch": 27,
+          "drive_flat": 30,
+          "drive_slope": 30,
+          "drive_rough": 30,
+          "T1": 30,
+          "chain": 30,
+          "T2": 30
+        },
+        "CPU_FULL": {
+          "trials_per_task": 5,
+          "run": 5,
+          "switch": 5,
+          "drive_flat": 5,
+          "drive_slope": 5,
+          "drive_rough": 5,
+          "T1": 5,
+          "chain": 5,
+          "T2": 5
+        },
+        "T2_GPU_FULL": {
+          "stable_at_2_16_s": 21,
+          "stable_at_8_s": 30,
+          "peak_self_mm": 0.604,
+          "passed_with_self_le_0_5_mm": 28,
+          "passed_without_self_contact": 0
+        }
+      },
+      "source_commit": "106e5f3",
+      "parameters": 7447015,
+      "task": "four-skill unified policy"
+    }
+  }
+}

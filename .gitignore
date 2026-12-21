@@ -1,0 +1,25 @@
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.ckpt
+*.npz
+*.h5
+*.bin
+*.mp4
+*.webm
+*.csv
+*.parquet
+data/
+datasets/
+scratch/
+logs/
+wandb/
+.venv/
+__pycache__/
+node_modules/
+
+# Local TorchScript exports and downloaded policies
+training/checkpoints/
+training/runs/
+*.ts
